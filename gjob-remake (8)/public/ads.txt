@@ -1,0 +1,5 @@
+# AdSense ID will be added after approval
+# Format: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+#
+# Apply at: https://www.google.com/adsense/start
+# After approval, replace this file with your real ads.txt
