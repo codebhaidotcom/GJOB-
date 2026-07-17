@@ -1,0 +1,18 @@
+name = "gjob"
+compatibility_date = "2026-06-02"
+pages_build_output_dir = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "gjob-db"
+database_id = "b0e15a7f-b086-44e3-b165-3455d01f8c9b"
+
+[[kv_namespaces]]
+binding = "CACHE"
+id = "13012eea915242118e7b1bac63f19b5e"
+
+[vars]
+SITE_URL = "https://gjob.pages.dev"
+SITE_NAME = "GJob.in"
+ADMIN_KEY = "gjob-admin-2026-secure-key"
+JWT_SECRET = "gjob-jwt-secret-key-2026"
